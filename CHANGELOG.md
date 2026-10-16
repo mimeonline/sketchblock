@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 0.3.2 - 2026-10-16
+
+### Changed
+
+- Link the global website footer and creator profile to Meierhoff Systems and its public project overview.
+
 ## 0.3.1 - 2026-10-08
 
 ### Changed

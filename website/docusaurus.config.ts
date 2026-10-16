@@ -70,6 +70,7 @@ const config: Config = {
         ]},
         {title: 'Project', items: [
           {label: 'About Michael', to: '/docs/project/about'},
+          {label: 'More projects by Meierhoff Systems', href: 'https://meierhoff-systems.de/projekte'},
           {label: 'Roadmap', href: 'https://github.com/mimeonline/sketchblock/blob/main/ROADMAP.md'},
           {label: 'GitHub', href: 'https://github.com/mimeonline/sketchblock'},
           {label: 'Security', to: '/docs/project/security'},

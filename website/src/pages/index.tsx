@@ -176,6 +176,7 @@ export default function Home(): ReactNode {
               <p>Sketchblock grew from a recurring frustration: editing a repository-backed diagram meant moving the file between Git, Excalidraw, exports, and commits. Live collaboration created another disconnected workspace. Sketchblock turns that round trip into one self-hosted, traceable workflow.</p>
               <div className={styles.founderLinks}>
                 <Link to="/docs/project/about">Read the full story</Link>
+                <Link href="https://meierhoff-systems.de/">Visit Meierhoff Systems</Link>
                 <Link href="https://methodatlas.meierhoff-systems.de/en">Explore Method Atlas</Link>
               </div>
             </div>
