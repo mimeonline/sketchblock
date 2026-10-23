@@ -31,6 +31,7 @@ const sketchblockVersion =
     : readGitTagVersion();
 
 const nextConfig: NextConfig = {
+  experimental: { agentUpgrade: "security" },
   output: "standalone",
   distDir: process.env.SKETCHBLOCK_DIST_DIR || ".next",
   env: {
