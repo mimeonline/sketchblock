@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## 0.3.3 - 2026-10-23
+
+### Security
+
+- Upgrade Next.js to the security-recommended version 16.4.2.
+- Base this security release on 0.3.0; changes from 0.3.1 and 0.3.2 are intentionally excluded.
+
 ## 0.3.0 - 2026-10-08
 
 ### Added
