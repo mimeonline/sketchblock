@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## 0.3.4 - 2026-12-18
+
+### Security
+
+- Update Next.js and its ESLint configuration to 16.4.6.
+- Base the patch on 0.3.3, leaving other in-progress changes outside this release.
+
 ## 0.3.3 - 2026-10-23
 
 ### Security
